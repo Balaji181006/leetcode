@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Balaji181006/leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Balaji181006/leetcode/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/Balaji181006/leetcode/tree/master/0392-is-subsequence) |
+| [1332-remove-palindromic-subsequences](https://github.com/Balaji181006/leetcode/tree/master/1332-remove-palindromic-subsequences) |
 ## String
 |  |
 | ------- |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Balaji181006/leetcode/tree/master/0392-is-subsequence) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Balaji181006/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [1108-defanging-an-ip-address](https://github.com/Balaji181006/leetcode/tree/master/1108-defanging-an-ip-address) |
+| [1332-remove-palindromic-subsequences](https://github.com/Balaji181006/leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [1859-sorting-the-sentence](https://github.com/Balaji181006/leetcode/tree/master/1859-sorting-the-sentence) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Balaji181006/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2678-number-of-senior-citizens](https://github.com/Balaji181006/leetcode/tree/master/2678-number-of-senior-citizens) |
