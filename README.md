@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Balaji181006/leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/Balaji181006/leetcode/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/Balaji181006/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0292-nim-game](https://github.com/Balaji181006/leetcode/tree/master/0292-nim-game) |
