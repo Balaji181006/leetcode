@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Balaji181006/leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Balaji181006/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/Balaji181006/leetcode/tree/master/0392-is-subsequence) |
+| [0415-add-strings](https://github.com/Balaji181006/leetcode/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/Balaji181006/leetcode/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Balaji181006/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Balaji181006/leetcode/tree/master/0944-delete-columns-to-make-sorted) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/Balaji181006/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0292-nim-game](https://github.com/Balaji181006/leetcode/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Balaji181006/leetcode/tree/master/0367-valid-perfect-square) |
+| [0415-add-strings](https://github.com/Balaji181006/leetcode/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/Balaji181006/leetcode/tree/master/0509-fibonacci-number) |
 | [0598-range-addition-ii](https://github.com/Balaji181006/leetcode/tree/master/0598-range-addition-ii) |
 | [0877-stone-game](https://github.com/Balaji181006/leetcode/tree/master/0877-stone-game) |
@@ -279,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/Balaji181006/leetcode/tree/master/0415-add-strings) |
 | [1646-get-maximum-in-generated-array](https://github.com/Balaji181006/leetcode/tree/master/1646-get-maximum-in-generated-array) |
 | [1688-count-of-matches-in-tournament](https://github.com/Balaji181006/leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Balaji181006/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
