@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Balaji181006/leetcode/tree/master/0136-single-number) |
+| [0338-counting-bits](https://github.com/Balaji181006/leetcode/tree/master/0338-counting-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Balaji181006/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/Balaji181006/leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/Balaji181006/leetcode/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/Balaji181006/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Balaji181006/leetcode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Balaji181006/leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/Balaji181006/leetcode/tree/master/0877-stone-game) |
