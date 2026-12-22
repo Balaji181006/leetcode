@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Balaji181006/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Balaji181006/leetcode/tree/master/0392-is-subsequence) |
 | [0541-reverse-string-ii](https://github.com/Balaji181006/leetcode/tree/master/0541-reverse-string-ii) |
+| [0696-count-binary-substrings](https://github.com/Balaji181006/leetcode/tree/master/0696-count-binary-substrings) |
 | [1332-remove-palindromic-subsequences](https://github.com/Balaji181006/leetcode/tree/master/1332-remove-palindromic-subsequences) |
 | [2396-strictly-palindromic-number](https://github.com/Balaji181006/leetcode/tree/master/2396-strictly-palindromic-number) |
 ## String
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0415-add-strings](https://github.com/Balaji181006/leetcode/tree/master/0415-add-strings) |
 | [0541-reverse-string-ii](https://github.com/Balaji181006/leetcode/tree/master/0541-reverse-string-ii) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/Balaji181006/leetcode/tree/master/0599-minimum-index-sum-of-two-lists) |
+| [0696-count-binary-substrings](https://github.com/Balaji181006/leetcode/tree/master/0696-count-binary-substrings) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Balaji181006/leetcode/tree/master/0944-delete-columns-to-make-sorted) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Balaji181006/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/Balaji181006/leetcode/tree/master/1108-defanging-an-ip-address) |
