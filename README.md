@@ -164,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/Balaji181006/leetcode/tree/master/0136-single-number) |
+| [0190-reverse-bits](https://github.com/Balaji181006/leetcode/tree/master/0190-reverse-bits) |
 | [0338-counting-bits](https://github.com/Balaji181006/leetcode/tree/master/0338-counting-bits) |
 | [0476-number-complement](https://github.com/Balaji181006/leetcode/tree/master/0476-number-complement) |
 | [0645-set-mismatch](https://github.com/Balaji181006/leetcode/tree/master/0645-set-mismatch) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Balaji181006/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/Balaji181006/leetcode/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/Balaji181006/leetcode/tree/master/0190-reverse-bits) |
 ## Tree
 |  |
 | ------- |
